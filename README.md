@@ -2,7 +2,7 @@
 
 # Qwen-Image-2512 · Image Studio
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kelebek16/qwen-image-2512-colab-image-studio/blob/main/qwen_image_studio.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/emrebalkan16/qwen-image-2512-colab-image-studio/blob/main/qwen_image_studio.ipynb)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB)
 ![Engine Diffusers](https://img.shields.io/badge/Engine-Diffusers-087F8C)
 ![Weights BF16](https://img.shields.io/badge/Weights-BF16-6750cc)
@@ -14,9 +14,9 @@ Describe an image on your phone and download it as a PNG. The Turkish web interf
   <img src="./docs/flow-en.svg" width="280" alt="Prompt · ngrok · FastAPI · Qwen-Image-2512 · BF16 · PNG up to 1664 px">
 </p>
 
-[![Samples: a carpet weaver, a conference poster, a coffee brand logo, a book cover and the Maiden's Tower at sunset](./docs/sample.jpg)](https://kelebek16.github.io/#gorseller)
+[![Samples: a carpet weaver, a conference poster, a coffee brand logo, a book cover and the Maiden's Tower at sunset](./docs/sample.jpg)](https://emrebalkan16.github.io/#gorseller)
 
-*[See the gallery](https://kelebek16.github.io/#gorseller): 54 images in six series, each rendered from a single English prompt in about 46 s on an RTX PRO 6000 Blackwell. The people and the brand are not real.*
+*[See the gallery](https://emrebalkan16.github.io/#gorseller): 54 images in six series, each rendered from a single English prompt in about 46 s on an RTX PRO 6000 Blackwell. The people and the brand are not real.*
 
 > Do not create images that imitate real people, brands or documents. Label the images as AI-generated. Prompts and images travel through ngrok to your Colab runtime.
 
@@ -39,7 +39,7 @@ Describe an image on your phone and download it as a PNG. The Turkish web interf
 
 Describe subject, setting, light and camera in full sentences, for example "Golden hour on a rooftop terrace in Istanbul, the Galata Tower softly blurred behind two friends, 35mm photograph, shallow depth of field." The model follows English and Chinese prompts best. It renders English text in the image reliably, for example on signs, posters and book covers. Turkish text with letters such as ı, İ, ş and ğ often comes out misspelled.
 
-The studio pairs with the [Wan 2.2 video studio](https://github.com/Kelebek16/wan-2.2-i2v-colab-video-studio): create a still here, then animate it there. The two models do not fit on one 96 GB GPU together, so stop one studio before starting the other.
+The studio pairs with the [Wan 2.2 video studio](https://github.com/emrebalkan16/wan-2.2-i2v-colab-video-studio): create a still here, then animate it there. The two models do not fit on one 96 GB GPU together, so stop one studio before starting the other.
 
 ## Session controls
 

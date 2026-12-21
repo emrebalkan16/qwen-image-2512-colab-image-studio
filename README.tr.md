@@ -2,7 +2,7 @@
 
 # Qwen-Image-2512 · Image Studio
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kelebek16/qwen-image-2512-colab-image-studio/blob/main/qwen_image_studio.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/emrebalkan16/qwen-image-2512-colab-image-studio/blob/main/qwen_image_studio.ipynb)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB)
 ![Motor Diffusers](https://img.shields.io/badge/Motor-Diffusers-087F8C)
 ![Ağırlıklar BF16](https://img.shields.io/badge/A%C4%9F%C4%B1rl%C4%B1klar-BF16-6750cc)
@@ -14,9 +14,9 @@ Telefonunuzdan bir görseli anlatın ve PNG olarak indirin. Türkçe web arayüz
   <img src="./docs/flow-tr.svg" width="280" alt="Açıklama · ngrok · FastAPI · Qwen-Image-2512 · BF16 · PNG en fazla 1664 px">
 </p>
 
-[![Örnekler: halı dokuyan bir kadın, bir konferans afişi, bir kahve markası logosu, bir kitap kapağı ve gün batımında Kız Kulesi](./docs/sample.jpg)](https://kelebek16.github.io/#gorseller)
+[![Örnekler: halı dokuyan bir kadın, bir konferans afişi, bir kahve markası logosu, bir kitap kapağı ve gün batımında Kız Kulesi](./docs/sample.jpg)](https://emrebalkan16.github.io/#gorseller)
 
-*[Galeriyi görün](https://kelebek16.github.io/#gorseller): altı seride 54 görsel. Her biri tek bir İngilizce açıklamadan, RTX PRO 6000 Blackwell üzerinde yaklaşık 46 sn'de üretildi. Kişiler ve marka gerçek değildir.*
+*[Galeriyi görün](https://emrebalkan16.github.io/#gorseller): altı seride 54 görsel. Her biri tek bir İngilizce açıklamadan, RTX PRO 6000 Blackwell üzerinde yaklaşık 46 sn'de üretildi. Kişiler ve marka gerçek değildir.*
 
 > Gerçek kişileri, markaları veya belgeleri taklit eden görseller üretmeyin. Görsellerin yapay zekâyla üretildiğini belirtin. Açıklamalar ve görseller ngrok üzerinden Colab oturumunuza iletilir.
 
@@ -39,7 +39,7 @@ Telefonunuzdan bir görseli anlatın ve PNG olarak indirin. Türkçe web arayüz
 
 Konuyu, mekânı, ışığı ve kamerayı tam cümlelerle anlatın. Örnek: "Golden hour on a rooftop terrace in Istanbul, the Galata Tower softly blurred behind two friends, 35mm photograph, shallow depth of field." Model en iyi İngilizce ve Çince açıklamalarla çalışır. Tabela, afiş ve kitap kapağı gibi görsellerdeki İngilizce yazıları doğru yazar. ı, İ, ş ve ğ gibi harfler içeren Türkçe yazılar ise çoğu zaman hatalı çıkar.
 
-Bu stüdyo [Wan 2.2 video stüdyosuyla](https://github.com/Kelebek16/wan-2.2-i2v-colab-video-studio) birlikte kullanılabilir: görseli burada üretin, orada videoya çevirin. İki model 96 GB'lık tek bir GPU'ya birlikte sığmaz. Birini başlatmadan önce diğerini kapatın.
+Bu stüdyo [Wan 2.2 video stüdyosuyla](https://github.com/emrebalkan16/wan-2.2-i2v-colab-video-studio) birlikte kullanılabilir: görseli burada üretin, orada videoya çevirin. İki model 96 GB'lık tek bir GPU'ya birlikte sığmaz. Birini başlatmadan önce diğerini kapatın.
 
 ## Oturumu yönetme
 
