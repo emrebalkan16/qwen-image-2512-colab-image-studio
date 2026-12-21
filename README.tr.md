@@ -35,7 +35,7 @@ Telefonunuzdan bir görseli anlatın ve PNG olarak indirin. Türkçe web arayüz
 | HF_TOKEN | Daha hızlı indirme için isteğe bağlı [Hugging Face anahtarı](https://huggingface.co/settings/tokens) |
 
 4. STOP kapalıyken **Tümünü çalıştır** seçeneğini kullanın. 4. adım modeli indirir ve ilerlemeyi yazdırır. 8. adım 16:9 bir deneme görseli üretir. 9. adım HTTPS tünelini açıp QR kodunu gösterir. Oturumu açık tutun.
-5. QR kodunu tarayıp giriş yapın. Görseli anlatın, en-boy oranını ve isterseniz bir tohum değeri seçin. Sayfa ilerlemeyi ve kalan süreyi gösterir. Sayfayı yenilerseniz veya sekmeye geri dönerseniz iş takibi devam eder.
+5. QR kodunu tarayıp giriş yapın. Görseli anlatın, en-boy oranını ve isterseniz bir seed değeri seçin. Sayfa ilerlemeyi ve kalan süreyi gösterir. Sayfayı yenilerseniz veya sekmeye geri dönerseniz iş takibi devam eder.
 
 Konuyu, mekânı, ışığı ve kamerayı tam cümlelerle anlatın. Örnek: "Golden hour on a rooftop terrace in Istanbul, the Galata Tower softly blurred behind two friends, 35mm photograph, shallow depth of field." Model en iyi İngilizce ve Çince açıklamalarla çalışır. Tabela, afiş ve kitap kapağı gibi görsellerdeki İngilizce yazıları doğru yazar. ı, İ, ş ve ğ gibi harfler içeren Türkçe yazılar ise çoğu zaman hatalı çıkar.
 
